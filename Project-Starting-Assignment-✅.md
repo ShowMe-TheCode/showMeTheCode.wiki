@@ -29,6 +29,8 @@
 ## 와이어프레임
 <img width="782" alt="스크린샷 2021-11-19 오전 11 54 55" src="https://user-images.githubusercontent.com/77182648/142557290-66d459bb-afdf-49f5-bd46-f14c4d55424a.png">
 
+## ERD (임시)
+![image](https://user-images.githubusercontent.com/77182648/142572467-cb29adbf-e20a-40e0-ba52-38e7c2ea78e1.png)
 
 
 ## 구현이슈
